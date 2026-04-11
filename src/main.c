@@ -6,7 +6,7 @@
 /*   By: lsarraci <lsarraci@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/09 17:19:08 by lsarraci          #+#    #+#             */
-/*   Updated: 2026/04/11 17:33:31 by lsarraci         ###   ########.fr       */
+/*   Updated: 2026/04/11 18:06:24 by lsarraci         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,8 +15,7 @@
 static void	initialize_and_run(t_game *game)
 {
 	create_window(&game->win, WIDTH, HEIGHT);
-	setup_hooks(game);
-	mlx_loop(game->win.mlx);
+	game_loop(game);
 	destroy_window(&game->win);
 }
 

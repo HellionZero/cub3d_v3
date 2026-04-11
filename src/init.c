@@ -6,8 +6,14 @@
 /*   By: lsarraci <lsarraci@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/09 17:21:21 by lsarraci          #+#    #+#             */
-/*   Updated: 2026/04/11 17:36:00 by lsarraci         ###   ########.fr       */
+/*   Updated: 2026/04/11 18:59:24 by lsarraci         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../include/cub.h"
+
+void	game_loop(t_game *game)
+{
+	setup_hooks(game);
+	mlx_loop(game->win.mlx);
+}

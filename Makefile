@@ -17,6 +17,10 @@ SRC = main.c \
 	hooks.c \
 	init.c \
 
+INPUT_DIR = input/
+
+SRC += $(INPUT_DIR)arrows.c \
+
 SRC:= $(addprefix src/, $(SRC))
 OBJ = $(SRC:.c=.o)
 OBJ = $(patsubst src/%.c,$(OBJDIR)/%.o,$(SRC))

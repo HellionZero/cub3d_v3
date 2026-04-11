@@ -6,7 +6,7 @@
 /*   By: lsarraci <lsarraci@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/09 17:22:12 by lsarraci          #+#    #+#             */
-/*   Updated: 2026/04/11 17:35:29 by lsarraci         ###   ########.fr       */
+/*   Updated: 2026/04/11 19:05:59 by lsarraci         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 void	create_window(t_window *win, int width, int height)
 {
-	win->mlx = mlx_init(width, height, "so_long", true);
+	win->mlx = mlx_init(width, height, "Cub3d version 0.3", true);
 	if (!win->mlx)
 	{
 		printf("Error initializing MLX42\n");
