@@ -1,4 +1,4 @@
-NAME = cub3D_V2
+NAME = cub3D_V3
 LIBS_DIR = ./libs
 LIBFT_DIR = $(LIBS_DIR)/libft
 OBJDIR = objects
